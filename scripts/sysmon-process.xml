@@ -1,0 +1,20 @@
+<!-- Records every process create and exit. Other noisy event types are turned off. -->
+<Sysmon schemaversion="4.50">
+  <EventFiltering>
+    <ProcessCreate onmatch="exclude"/>
+    <ProcessTerminate onmatch="exclude"/>
+    <FileCreateTime onmatch="include"/>
+    <NetworkConnect onmatch="include"/>
+    <DriverLoad onmatch="include"/>
+    <ImageLoad onmatch="include"/>
+    <CreateRemoteThread onmatch="include"/>
+    <RawAccessRead onmatch="include"/>
+    <ProcessAccess onmatch="include"/>
+    <FileCreate onmatch="include"/>
+    <RegistryEvent onmatch="include"/>
+    <FileCreateStreamHash onmatch="include"/>
+    <PipeEvent onmatch="include"/>
+    <WmiEvent onmatch="include"/>
+    <DnsQuery onmatch="include"/>
+  </EventFiltering>
+</Sysmon>
